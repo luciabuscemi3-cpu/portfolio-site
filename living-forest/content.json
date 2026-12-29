@@ -1,0 +1,99 @@
+{
+  "settings": {
+    "welcomeTitle": "Cedar Sanctuary and Medicinal Plants Project",
+    "welcomeText": "Click a cedar sanctuary on the map to experience the forest and listen to stories.",
+    "welcomeNote": "",
+    "introTitle": "Cedar Sanctuary and Medicinal Plants Project",
+    "introText": "We are calling for the creation of a network of Cedar Tree Sanctuaries. The sanctuaries will honor the deep connection between cedars and the people who have stewarded this land from time immemorial. Cedar has many uses including making clothing, medicine, and canoes. We are working with partners to map remaining cedar groves, to protect culturally significant areas, and to build a coalition of Cedar Tree Sanctuary supporters, particularly among the Coast Salish peoples, environmental organizations, and influencers. The project will use education/community building to leverage policy change, in particular, a new DNR policy to protect culturally significant legacy forests.",
+    "introButton": "Explore the map",
+    "apiKey": "",
+    "basemapUrl": "https://server.arcgisonline.com/arcgis/rest/services/World_Topo_Map/MapServer",
+    "riskBasemapUrl": "https://server.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer",
+    "basemap": "arcgis/topographic",
+    "riskBasemap": "arcgis/imagery",
+    "startCenter": [-123.8, 48.148],
+    "startZoom": 10,
+    "learnMoreDelaySeconds": 5,
+    "ambientAudio": "audio/forestaudio.m4a",
+    "ambientVolume": 0.5,
+    "ambientDuckVolume": 0.08,
+    "timberSalesLayer": {
+      "type": "featurelayer",
+      "url": "https://services2.arcgis.com/NlsizNmbMFiinWw4/arcgis/rest/services/tribalsales/FeatureServer/0"
+    },
+    "timberSalesNameField": "Slug",
+    "timberSalesPopup": {
+      "title": "{TS_NM}",
+      "fields": [
+        { "field": "TS_ACRES", "label": "Acres" },
+        { "field": "TS_STATUS_", "label": "Status" },
+        { "field": "TS_AUCTION", "label": "Auction" },
+        { "field": "TS_EXPIRE_", "label": "Expires" }
+      ]
+    },
+    "timberSalesSource": "WA DNR / USFS timber sale data"
+  },
+  "sites": {
+    "sadie-creek": {
+      "displayName": "Twin Rivers and Sadie Creek Campground Forests",
+      "latitude": 48.13367,
+      "longitude": -123.90718,
+      "labelPosition": "above",
+      "type": "video",
+      "panoramaVideo": "videos/docholliday.mp4",
+      "timberSalesMatch": "klallam",
+      "riskNote": "",
+      "learnMore": [
+        {
+          "title": "Hear Stories from Lower Elwha Klallam Tribal Citizens",
+          "stories": [
+            { "speaker": "Speaker name, Tribe", "title": "Video coming soon", "video": "", "youtube": "", "captions": "", "description": "" }
+          ]
+        },
+        {
+          "title": "Hear Stories of Forest Health and Resilience",
+          "stories": [
+            { "speaker": "Speaker name, Tribe or organization", "title": "Video coming soon", "video": "", "youtube": "", "captions": "", "description": "" }
+          ]
+        },
+        {
+          "title": "Learn about our Success in Saving this Forest",
+          "stories": [
+            { "speaker": "Speaker name, Tribe or organization", "title": "Video coming soon", "video": "", "youtube": "", "captions": "", "description": "" }
+          ]
+        }
+      ]
+    },
+    "striped-peak": {
+      "displayName": "Striped Peak Forests",
+      "latitude": 48.1622,
+      "longitude": -123.6986,
+      "labelPosition": "below",
+      "type": "viewer360",
+      "embedUrl": "https://dcproductions.com/stripedpeak360/",
+      "timberSalesMatch": "klallam",
+      "riskNote": "To the Klallam, the forests...",
+      "learnMore": [
+        {
+          "title": "Hear Stories from Lower Elwha Klallam Tribal Citizens",
+          "stories": [
+            { "title": "Story one", "speaker": "Talesha Francis, Lower Elwha Klallam", "video": "videos/talesha.mp4", "captions": "", "description": "Description..." },
+            { "title": "Story two", "speaker": "Linda Weichman, Lower Elwha Klallam", "video": "videos/Linda.mp4", "captions": "", "description": "" }
+          ]
+        },
+        {
+          "title": "Hear Stories of Forest Health and Resilience",
+          "stories": [
+            { "speaker": "Speaker name, Tribe or organization", "title": "Video coming soon", "video": "", "youtube": "", "captions": "", "description": "" }
+          ]
+        },
+        {
+          "title": "Learn About Risks to this Forest",
+          "stories": [
+            { "speaker": "Speaker name, Tribe or organization", "title": "Video coming soon", "video": "", "youtube": "", "captions": "", "description": "" }
+          ]
+        }
+      ]
+    }
+  }
+}
